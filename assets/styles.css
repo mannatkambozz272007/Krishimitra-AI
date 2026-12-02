@@ -1,0 +1,322 @@
+/* assets/styles.css - KrishiMitra AI Modern Commercial Agricultural SaaS Theme */
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --deep-forest-green: #174C35;
+  --fresh-green: #4F8A5B;
+  --soft-sage: #E7EFE6;
+  --warm-cream: #F8F7F0;
+  --charcoal: #25312B;
+  --white: #FFFFFF;
+  --muted-gold: #D5A84B;
+  --border-subtle: #E2EBE2;
+  --text-muted: #5A6D63;
+  --shadow-sm: 0 2px 6px rgba(23, 76, 53, 0.05);
+  --shadow-md: 0 4px 14px rgba(23, 76, 53, 0.08);
+  --shadow-lg: 0 8px 24px rgba(23, 76, 53, 0.12);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+}
+
+/* Global Font & Body */
+html, body, [class*="css"] {
+  font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: var(--charcoal);
+  background-color: var(--warm-cream);
+}
+
+/* Main Streamlit Container */
+.main .block-container {
+  padding-top: 1.2rem;
+  padding-bottom: 3rem;
+  max-width: 1260px;
+}
+
+/* Sidebar Styling */
+section[data-testid="stSidebar"] {
+  background-color: #174C35 !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p,
+section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] span,
+section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] label,
+section[data-testid="stSidebar"] h1,
+section[data-testid="stSidebar"] h2,
+section[data-testid="stSidebar"] h3 {
+  color: #FFFFFF !important;
+}
+
+section[data-testid="stSidebar"] hr {
+  border-color: rgba(255, 255, 255, 0.15) !important;
+}
+
+/* Sidebar Radio Buttons */
+section[data-testid="stSidebar"] .stRadio > div {
+  gap: 5px;
+}
+
+section[data-testid="stSidebar"] .stRadio > div > label {
+  background: rgba(255, 255, 255, 0.06);
+  padding: 9px 13px;
+  border-radius: var(--radius-sm);
+  color: #E7EFE6 !important;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+  border: 1px solid transparent;
+}
+
+section[data-testid="stSidebar"] .stRadio > div > label:hover {
+  background: rgba(255, 255, 255, 0.14);
+  color: #FFFFFF !important;
+  border-color: rgba(213, 168, 75, 0.4);
+}
+
+/* Headers & Typography */
+h1 {
+  color: var(--deep-forest-green);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+h2, h3, h4 {
+  color: var(--deep-forest-green);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+/* Hero Banner */
+.km-hero-card {
+  background: linear-gradient(135deg, #174C35 0%, #1F5A3F 55%, #4F8A5B 100%);
+  border-radius: var(--radius-lg);
+  padding: 2.2rem 2.4rem;
+  color: #FFFFFF;
+  margin-bottom: 1.8rem;
+  box-shadow: var(--shadow-lg);
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.km-hero-card::after {
+  content: "";
+  position: absolute;
+  top: -40px;
+  right: -40px;
+  width: 240px;
+  height: 240px;
+  background: radial-gradient(circle, rgba(213, 168, 75, 0.28) 0%, rgba(213, 168, 75, 0) 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.km-hero-title {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: #FFFFFF !important;
+  margin: 0 0 0.5rem 0;
+  line-height: 1.2;
+}
+
+.km-hero-subtitle {
+  font-size: 1.08rem;
+  color: #E7EFE6 !important;
+  max-width: 720px;
+  margin-bottom: 0.8rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.km-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(213, 168, 75, 0.22);
+  border: 1px solid #D5A84B;
+  color: #F8F7F0;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 3px 12px;
+  border-radius: 50px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.8rem;
+}
+
+/* Metric / Stat Card */
+.km-stat-card {
+  background: var(--white);
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.35rem;
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  height: 100%;
+}
+
+.km-stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--fresh-green);
+}
+
+.km-stat-label {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.35rem;
+}
+
+.km-stat-value {
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: var(--deep-forest-green);
+  line-height: 1.2;
+}
+
+.km-stat-desc {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-top: 0.35rem;
+}
+
+/* Modern Card */
+.km-card {
+  background: var(--white);
+  border-radius: var(--radius-md);
+  padding: 1.4rem;
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 1.2rem;
+  transition: box-shadow 0.2s ease;
+}
+
+.km-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.km-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--soft-sage);
+  padding-bottom: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.km-card-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--deep-forest-green);
+  margin: 0;
+}
+
+/* Badge styles */
+.km-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.km-badge-green {
+  background: var(--soft-sage);
+  color: var(--deep-forest-green);
+  border: 1px solid #C4D9C3;
+}
+
+.km-badge-gold {
+  background: #FFF8E6;
+  color: #9E7416;
+  border: 1px solid #F0D99D;
+}
+
+/* Recommendation Hero Display */
+.km-rec-box {
+  background: linear-gradient(135deg, #F8FBF8 0%, #EFF6F0 100%);
+  border: 2px solid var(--fresh-green);
+  border-radius: var(--radius-lg);
+  padding: 1.8rem;
+  box-shadow: var(--shadow-md);
+  margin-bottom: 1.5rem;
+}
+
+.km-rec-crop-name {
+  font-size: 2.3rem;
+  font-weight: 800;
+  color: var(--deep-forest-green);
+  margin: 0.2rem 0;
+}
+
+.km-rec-conf {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--fresh-green);
+}
+
+/* Form controls & Buttons */
+.stButton > button {
+  background-color: var(--deep-forest-green) !important;
+  color: #FFFFFF !important;
+  border-radius: var(--radius-sm) !important;
+  font-weight: 600 !important;
+  border: none !important;
+  padding: 0.55rem 1.4rem !important;
+  transition: all 0.2s ease !important;
+  box-shadow: var(--shadow-sm) !important;
+}
+
+.stButton > button:hover {
+  background-color: var(--fresh-green) !important;
+  color: #FFFFFF !important;
+  box-shadow: var(--shadow-md) !important;
+  transform: translateY(-1px);
+}
+
+.stDownloadButton > button {
+  background-color: var(--fresh-green) !important;
+  color: #FFFFFF !important;
+  border-radius: var(--radius-sm) !important;
+  font-weight: 600 !important;
+  border: none !important;
+  padding: 0.55rem 1.4rem !important;
+}
+
+/* Alert Boxes */
+.km-alert-info {
+  background: #EEF6FC;
+  border-left: 4px solid #2087D7;
+  padding: 0.9rem 1.2rem;
+  border-radius: var(--radius-sm);
+  color: #1A4971;
+  font-size: 0.9rem;
+  margin: 1rem 0;
+}
+
+.km-alert-warning {
+  background: #FFF9EC;
+  border-left: 4px solid var(--muted-gold);
+  padding: 0.9rem 1.2rem;
+  border-radius: var(--radius-sm);
+  color: #7D5C14;
+  font-size: 0.9rem;
+  margin: 1rem 0;
+}
+
+/* Footer note */
+.km-footer {
+  text-align: center;
+  padding: 2.2rem 0 1rem 0;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border-subtle);
+  margin-top: 3.5rem;
+}
